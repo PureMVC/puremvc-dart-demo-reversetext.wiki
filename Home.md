@@ -3,6 +3,7 @@ This simple demo shows the most common actors and collaborations found in a Pure
 
 * [Live Demo](http://puremvc.org/pages/demos/Dart/Demo_Dart_ReverseText/)
 * [Discussion](http://forums.puremvc.org/index.php?topic=2009.0)
+* [PureMVC Dart MultiCore Framework](https://github.com/PureMVC/puremvc-dart-multicore-framework/wiki)
 
 ## Status
 Production
