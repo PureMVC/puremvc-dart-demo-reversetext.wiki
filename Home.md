@@ -5,7 +5,7 @@ This simple demo shows the most common actors and collaborations found in a Pure
 * [Discussion](http://forums.puremvc.org/index.php?topic=2009.0)
 
 ## Status
-Production
+Production - [Version 1.3](https://github.com/PureMVC/puremvc-dart-demo-reversetext/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Google Dart](http://www.dartlang.org)
