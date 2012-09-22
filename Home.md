@@ -9,7 +9,7 @@ Production - [Version 1.5](https://github.com/PureMVC/puremvc-dart-demo-reverset
 
 ## Platforms / Technologies
 * [Google Dart](http://www.dartlang.org)
-* JavaScript 1.5, DOM
+* JavaScript, DOM
 * [Bootstrap Base CSS](http://twitter.github.com/bootstrap/base-css.html)
 
 ## Features 
