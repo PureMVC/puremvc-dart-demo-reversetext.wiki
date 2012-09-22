@@ -4,6 +4,9 @@ This simple demo shows the most common actors and collaborations found in a Pure
 * [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Dart/Demo_Dart_ReverseText/&desc=PureMVC%20Dart%20Demo:%20Reverse%20Text)
 * [Discussion](http://forums.puremvc.org/index.php?topic=2009.0)
 
+## Screenshot
+![PureMVC Dart Demo: Reverse Text](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Dart-ReverseText.png)
+
 ## Status
 Production - [Version 1.5](https://github.com/PureMVC/puremvc-dart-demo-reversetext/blob/master/version.txt)
 
