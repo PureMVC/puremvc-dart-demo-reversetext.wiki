@@ -16,9 +16,11 @@ Production - [Version 1.5](https://github.com/PureMVC/puremvc-dart-demo-reverset
 * [Bootstrap Base CSS](http://twitter.github.com/bootstrap/base-css.html)
 
 ## Features 
+Keep in mind that this demo is not about achieving the smallest amount of code, but rather to demonstrate the classes, responsibilities, and collaboration patterns that are typically used in a PureMVC-based application of any size.
+
 Demonstrated are how to...
-* Use an MVCFacade to initialize and startup a PureMVC core.
-Prepare the Model, View, and Controller regions of the PureMVC core using MVCMacroCommand and MVCSimpleCommands.
+* Use a Facade instance to initialize and startup a PureMVC core.
+Prepare the Model, View, and Controller regions of the PureMVC core using a MacroCommand and SimpleCommands.
 * Use an MVCMediator to forward user input from view components on to other parts of a PureMVC core for processing.
 * Use business logic in a SimpleCommand that both updates data in a Proxy and conditionally notifies an Mediator with information about the process.
 Store data in an Proxy, and have the Proxy notify the rest of the core when that data is changed.
