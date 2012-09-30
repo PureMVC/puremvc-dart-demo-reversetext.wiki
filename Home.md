@@ -8,7 +8,7 @@ This simple demo shows the most common actors and collaborations found in a Pure
 ![PureMVC Dart Demo: Reverse Text](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Dart-ReverseText.png)
 
 ## Status
-Production - [Version 1.5](https://github.com/PureMVC/puremvc-dart-demo-reversetext/blob/master/version.txt)
+Production - [Version 2.0](https://github.com/PureMVC/puremvc-dart-demo-reversetext/blob/master/VERSION)
 
 ## Platforms / Technologies
 * [Google Dart](http://www.dartlang.org)
@@ -29,7 +29,8 @@ Have an Mediator show interest in certain Notifications and handle them by updat
 Twitter's Bootstrap is used only for its Base CSS, to make it look pretty.
 
 ## License
-PureMVC Reverse Text Demo for JavaScript - Copyright(c) 2012 David Foley, Ported to Dart by Cliff Hall
+PureMVC Reverse Text Demo for JavaScript - Copyright(c) 2012 David Foley, 
+PureMVC Reverse Text Demo ported to Dart - Copyright(c) 2012 Cliff Hall
 PureMVC Framework - Copyright(c) 2006-2012 Futurescale, Inc.
 All rights reserved.
 
